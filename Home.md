@@ -1,4 +1,5 @@
 Projet réalisé par:  
+Groupe 12   
 **Maxime Baudinot**  
 **Mugisha Tuyishime**
 
