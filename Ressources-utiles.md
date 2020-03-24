@@ -1,0 +1,5 @@
+* [Tuto DRF avec React](https://wsvincent.com/django-rest-framework-react-tutorial/)
+* [Vidéo tuto React router](https://www.youtube.com/watch?v=Law7wfdg_ls)
+* [Librarie Leaflet (OpenstreetMap) ](https://leafletjs.com/)
+* [Création API REST](https://medium.com/@BennettGarner/build-your-first-rest-api-with-django-rest-framework-e394e39a482c)
+* [Création modèles Django](https://docs.djangoproject.com/fr/2.2/topics/db/models/) 
